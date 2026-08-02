@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<marketplace>
+    <products>
+        <product id="p001">
+            <name>Handwoven Adire Tote Bag</name>
+            <category>Bags</category>
+            <price currency="NGN">8500</price>
+            <artisan>Bisi Adeyemi</artisan>
+            <origin>Abeokuta, Ogun State</origin>
+            <description>A spacious tote bag hand-dyed using traditional Adire tie-and-dye techniques on 100% cotton fabric. Each piece is unique, reinforced with leather handles.</description>
+            <stock>14</stock>
+            <rating>4.8</rating>
+            <image>media/images/adire-tote.jpg</image>
+            <thumbnail>media/images/adire-tote-thumb.jpg</thumbnail>
+        </product>
+
+        <product id="p002">
+            <name>Carved Ebony Wall Mask</name>
+            <category>Home Decor</category>
+            <price currency="NGN">15000</price>
+            <artisan>Chuka Obi</artisan>
+            <origin>Benin City, Edo State</origin>
+            <description>A hand-carved ceremonial-style wall mask crafted from solid ebony wood, finished with natural oil for a rich dark sheen. Ideal statement decor piece.</description>
+            <stock>6</stock>
+            <rating>4.9</rating>
+            <image>media/images/ebony-mask.jpg</image>
+            <thumbnail>media/images/ebony-mask-thumb.jpg</thumbnail>
+        </product>
+
+        <product id="p003">
+            <name>Beaded Maasai-Inspired Necklace</name>
+            <category>Jewelry</category>
+            <price currency="NGN">6200</price>
+            <artisan>Amara Nwosu</artisan>
+            <origin>Enugu State</origin>
+            <description>Vibrant multi-strand beadwork necklace, handcrafted using glass beads and waxed cotton thread. Adjustable clasp fits most neck sizes.</description>
+            <stock>22</stock>
+            <rating>4.6</rating>
+            <image>media/images/beaded-necklace.jpg</image>
+            <thumbnail>media/images/beaded-necklace-thumb.jpg</thumbnail>
+        </product>
+
+        <product id="p004">
+            <name>Handmade Clay Water Pot</name>
+            <category>Pottery</category>
+            <price currency="NGN">9800</price>
+            <artisan>Ngozi Eze</artisan>
+            <origin>Nsukka, Enugu State</origin>
+            <description>Traditional terracotta water pot shaped by hand on a potter's wheel and fired using age-old techniques. Naturally cools stored water.</description>
+            <stock>9</stock>
+            <rating>4.7</rating>
+            <image>media/images/clay-pot.jpg</image>
+            <thumbnail>media/images/clay-pot-thumb.jpg</thumbnail>
+        </product>
+
+        <product id="p005">
+            <name>Woven Raffia Table Mat Set</name>
+            <category>Home Decor</category>
+            <price currency="NGN">4500</price>
+            <artisan>Tolu Fashina</artisan>
+            <origin>Osun State</origin>
+            <description>Set of 6 durable raffia table mats, hand-woven in geometric patterns. Heat-resistant and easy to clean, adds rustic charm to any dining table.</description>
+            <stock>30</stock>
+            <rating>4.5</rating>
+            <image>media/images/raffia-mats.jpg</image>
+            <thumbnail>media/images/raffia-mats-thumb.jpg</thumbnail>
+        </product>
+
+        <product id="p006">
+            <name>Hand-Stitched Leather Sandals</name>
+            <category>Footwear</category>
+            <price currency="NGN">11000</price>
+            <artisan>Ibrahim Sule</artisan>
+            <origin>Kano State</origin>
+            <description>Genuine leather sandals hand-stitched using traditional Hausa craftsmanship, featuring tooled leather patterns and a comfortable flat sole.</description>
+            <stock>17</stock>
+            <rating>4.7</rating>
+            <image>media/images/leather-sandals.jpg</image>
+            <thumbnail>media/images/leather-sandals-thumb.jpg</thumbnail>
+        </product>
+    </products>
+
+    <categories>
+        <category>All</category>
+        <category>Bags</category>
+        <category>Home Decor</category>
+        <category>Jewelry</category>
+        <category>Pottery</category>
+        <category>Footwear</category>
+    </categories>
+</marketplace>
